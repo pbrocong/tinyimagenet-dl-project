@@ -1,0 +1,24 @@
+# Large binaries (model checkpoints) — exceed GitHub 50MB warning / 100MB limit
+*.pt
+*.pth
+
+# Submission archives (over 100MB hard limit)
+*.zip
+_submit/
+202135777*
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Drive-mounted dataset and Colab artifacts (re-downloadable from PDF)
+tiny-imagenet-200/
+tiny-imagenet-200.zip
